@@ -36,7 +36,7 @@ def draw_receipt(r, path):
     rule(y)
     y += 45
     for left, right in zip(r["left"], r["right"]):
-        for x, colon, (label, value) in ((M, 215, left), (580, 700, right)):
+        for x, colon, (label, value) in ((M, 232, left), (585, 735, right)):
             text(x, y, label, bold=True)
             text(colon, y, ":")
             text(colon + 30, y, value)
@@ -72,7 +72,7 @@ def draw_receipt(r, path):
     y += 110
     rule(y)
     text(W / 2, y + 60, "THANKING YOU.. VISIT AGAIN...", 38, anchor="mm")
-    img.crop((0, 0, W, y + 130)).save(path)
+    img.crop((0, 0, W, y + 130)).quantize(16).save(path, optimize=True)
 
 
 if __name__ == "__main__":
