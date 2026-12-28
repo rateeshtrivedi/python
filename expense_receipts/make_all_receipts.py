@@ -177,27 +177,35 @@ def make_receipt(kind, serial):
     }, day, person
 
 
-def main():
-    shutil.rmtree(OUT, ignore_errors=True)
+def make_batch(all_kinds, total, out, first_serial=1, one_folder=False, varying=()):
+    """Draws `total` receipts split equally between the types, and writes receipts.csv.
+    Types in `varying` get fresh prices on every receipt (for example utility bills)."""
+    shutil.rmtree(out, ignore_errors=True)
+    out.mkdir(parents=True)
     rows = []
-    for t, (category, kinds) in enumerate(KINDS.items()):
-        folder = OUT / category.replace(" ", "_")
-        folder.mkdir(parents=True)
-        # 200 / 7 is not whole, so the first few types get one extra
-        count = COUNT // len(KINDS) + (t < COUNT % len(KINDS))
+    for t, (category, kinds) in enumerate(all_kinds.items()):
+        label = category.replace(" ", "_")
+        folder = out if one_folder else out / label
+        folder.mkdir(exist_ok=True)
+        # if the total does not divide equally, the first few types get one extra
+        count = total // len(all_kinds) + (t < total % len(all_kinds))
         for i in range(1, count + 1):
-            r, day, person = make_receipt(kinds[i % len(kinds)], len(rows) + 1)
+            serial = first_serial + len(rows)
+            if category in varying:
+                rates.clear()
+            r, day, person = make_receipt(kinds[i % len(kinds)], serial)
+            assert font(42, True).getlength(r["shop"]) < 880
             assert all(font(34).getlength(n) < 420 for n, _, _ in r["items"])
             assert all(font(34).getlength(v) < 315 for _, v in r["left"])
             assert all(font(34).getlength(v) < 175 for _, v in r["right"])
-            path = folder / f"{folder.name}_{i:02d}.png"
+            path = folder / (f"{label}_{serial}.png" if one_folder else f"{label}_{i:02d}.png")
             draw_receipt(r, path)
-            rows.append([path.relative_to(OUT).as_posix(), category, r["shop"],
+            rows.append([path.relative_to(out).as_posix(), category, r["shop"],
                          r["address"][1], person, r["left"][0][1], day.isoformat(),
                          r["right"][1][1],
                          "; ".join(f"{n} x{q} @ {p}" for n, q, p in r["items"]),
                          sum(q * p for _, q, p in r["items"])])
-    with open(OUT / "receipts.csv", "w", newline="") as f:
+    with open(out / "receipts.csv", "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["file", "expense_type", "shop", "city", "name", "bill_no",
                     "date", "time", "items", "total_rs"])
@@ -205,4 +213,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    make_batch(KINDS, COUNT, OUT)
