@@ -1,0 +1,51 @@
+file,expense_type,shop,city,name,bill_no,date,time,items,total_rs
+Travel_701.png,Travel,Musafir Tours,Pune,Vihaan Bose,B130626-701,2026-06-13,9:12AM,Train Ticket x2 @ 800; Luggage Charges x1 @ 120; Reservation Charges x1 @ 50; Travel Insurance x1 @ 60,1830
+Travel_702.png,Travel,City Hop Cabs,Chandigarh,Kavya Mehta,B211226-702,2026-12-21,4:50PM,Auto Fare x1 @ 250,250
+Travel_703.png,Travel,Musafir Tours,Pune,Rohan Reddy,B060326-703,2026-03-06,10:39AM,Train Ticket x1 @ 1350; Luggage Charges x1 @ 130,1480
+Travel_704.png,Travel,City Hop Cabs,Chandigarh,Tara Rao,B050126-704,2026-01-05,7:30PM,Airport Drop x1 @ 1200; Waiting Charges x1 @ 70; Toll Charges x1 @ 90; Parking Charges x1 @ 20,1380
+Food_705.png,Food,Ghar Bazaar Grocery,Gurugram,Arjun Reddy,B100226-705,2026-02-10,6:15PM,Basmati Rice 5kg x1 @ 480; Biscuit Pack x3 @ 25; Bread x1 @ 35,590
+Food_706.png,Food,Annapurna Bhojnalaya,Lucknow,Yash Mehta,B040226-706,2026-02-04,7:42PM,Idli Sambar x2 @ 90; Tandoori Roti x6 @ 22; Buttermilk x1 @ 45; Rasmalai x1 @ 110,467
+Food_707.png,Food,Hara Bhara Grocers,Gurugram,Isha Verma,B041226-707,2026-12-04,9:00AM,Vegetables (per kg) x1 @ 80; Bread x1 @ 50; Biscuit Pack x1 @ 20,150
+Food_708.png,Food,Rasoi Ghar Restaurant,Bhopal,Meera Patel,B020426-708,2026-04-02,8:03PM,Kadai Paneer x2 @ 230,460
+Stationary_709.png,Stationary,Kalam Dawat Stationers,Noida,Nikhil Iyer,B291126-709,2026-11-29,2:57PM,Gel Pen Pack x2 @ 80; File Folder x2 @ 30; Glue Stick x1 @ 30; Stapler x1 @ 60,310
+Stationary_710.png,Stationary,Likhawat Stationers,Bhopal,Ananya Sharma,B110526-710,2026-05-11,5:34PM,Geometry Box x1 @ 140; Sharpener x4 @ 10,180
+Stationary_711.png,Stationary,Kalam Dawat Stationers,Noida,Rohan Nair,B160526-711,2026-05-16,12:36PM,Notebook x5 @ 60; Chart Paper x6 @ 20; Glue Stick x3 @ 30; File Folder x2 @ 30,570
+Stationary_712.png,Stationary,Kalam Dawat Stationers,Noida,Ananya Rao,B010126-712,2026-01-01,1:35PM,Colour Pencil Set x1 @ 160; Sharpener x4 @ 9,196
+Health_713.png,Health,Vital Roots Health Mart,Bhopal,Rohan Mehta,B270326-713,2026-03-27,3:32PM,Vitamin C Tablets x2 @ 380; Muesli 500g x2 @ 220; Green Tea Pack x1 @ 190; Peanut Butter x1 @ 250,1640
+Health_714.png,Health,Surya Yoga Kendra,Jaipur,Aarav Nair,B210426-714,2026-04-21,6:22AM,Swimming Pass (1 Mth) x1 @ 1200,1200
+Health_715.png,Health,Aahar Nutrition Store,New Delhi,Isha Iyer,B120526-715,2026-05-12,5:13PM,Whey Protein 500g x1 @ 1250,1250
+Health_716.png,Health,Bajrang Fitness Gym,Noida,Manav Nair,B020326-716,2026-03-02,2:30PM,Gym Membership (1 Mth) x1 @ 1000; Diet Consultation x1 @ 550; Steam Bath x2 @ 180; Locker Charges x1 @ 150,2060
+Laundry_717.png,Laundry,Dhulai Express,Lucknow,Sneha Reddy,B310826-717,2026-08-31,1:51PM,Jeans Wash & Iron x5 @ 45,225
+Laundry_718.png,Laundry,Press Wala Laundry,Noida,Nikhil Singh,B200126-718,2026-01-20,5:13PM,Lehenga Dry Clean x1 @ 480; Sweater Dry Clean x1 @ 110,590
+Laundry_719.png,Laundry,Shubh Dry Cleaners,Chandigarh,Tara Iyer,B060226-719,2026-02-06,7:34PM,Wash & Fold (per kg) x3 @ 100; Quilt Dry Clean x1 @ 390; Steam Iron Only x2 @ 18,726
+Laundry_720.png,Laundry,Bubble Wash Laundry,Bhopal,Meera Reddy,B200626-720,2026-06-20,12:10PM,Blazer Dry Clean x1 @ 310; Bedsheet Wash x4 @ 70; School Uniform Wash x3 @ 40; Quilt Dry Clean x1 @ 260,970
+Medical_721.png,Medical,Seva Diagnostic Centre,New Delhi,Isha Patel,B170826-721,2026-08-17,12:54PM,Physiotherapy Session x1 @ 370; ECG x1 @ 220; Ultrasound x1 @ 850; Vaccination x1 @ 860,2300
+Medical_722.png,Medical,Aaram Pharmacy,Lucknow,Ananya Mehta,B250626-722,2026-06-25,7:15PM,Cough Syrup x2 @ 80; Glucose Powder x1 @ 85; Crepe Bandage x2 @ 120,485
+Medical_723.png,Medical,Seva Diagnostic Centre,New Delhi,Neha Sharma,B160126-723,2026-01-16,1:39PM,Skin Check-up x1 @ 430; Blood Test (CBC) x1 @ 420; Ultrasound x1 @ 850; Vaccination x1 @ 860,2560
+Medical_724.png,Medical,Nirog Medical Store,Bhopal,Manav Sharma,B070726-724,2026-07-07,10:00AM,Cough Syrup x2 @ 110,220
+Accommodation_725.png,Accommodation,Sukoon PG,Gurugram,Kavya Reddy,B090526-725,2026-05-09,3:48PM,Single Room Rent x1 @ 9200; Cupboard Rent x1 @ 220; Mess Charges x1 @ 3150; Security Deposit x1 @ 2050,14620
+Accommodation_726.png,Accommodation,Atithi Bhavan,Chandigarh,Meera Patel,B071226-726,2026-12-07,10:23AM,Standard Room x2 @ 1350; Late Check-out x1 @ 410,3110
+Accommodation_727.png,Accommodation,Basera PG House,Lucknow,Pooja Rao,B200726-727,2026-07-20,6:37PM,Shared Room Rent x2 @ 5200; Cupboard Rent x1 @ 100,10500
+Accommodation_728.png,Accommodation,Pahadi Homestay,Bhopal,Nikhil Reddy,B240526-728,2026-05-24,8:57AM,Deluxe Room x3 @ 2400; Late Check-out x1 @ 420; Room Service x1 @ 140; Breakfast x1 @ 110,7870
+Other_729.png,Other,Sahayak Services,Bhopal,Diya Nair,B250326-729,2026-03-25,10:46AM,Shoe Repair x1 @ 140; Duplicate Key x2 @ 90; Service Charge x1 @ 25,345
+Other_730.png,Other,Yaadein Gift Shop,Gurugram,Neha Kapoor,B061026-730,2026-10-06,10:45AM,Festival Hamper x1 @ 1200; Greeting Card x2 @ 80; Gift Wrapping x2 @ 55,1470
+Other_731.png,Other,Jugaad Repair Shop,Chandigarh,Manav Kapoor,B020626-731,2026-06-02,7:27PM,Umbrella Repair x1 @ 40,40
+Other_732.png,Other,Phool Bagiya Florist,Lucknow,Dev Reddy,B260526-732,2026-05-26,8:27PM,Birthday Gift x1 @ 770,770
+Shopping_733.png,Shopping,Gadget Gali,Bhopal,Pooja Joshi,B081026-733,2026-10-08,4:51PM,Sports Shoes x1 @ 1400; Mobile Cover x2 @ 310; Slippers x1 @ 190; Water Bottle x1 @ 170,2380
+Shopping_734.png,Shopping,Trendy Tana Bana,Bhopal,Ananya Gupta,B300126-734,2026-01-30,1:51PM,Saree x1 @ 1250; Leather Belt x1 @ 410; T-Shirt x2 @ 350; Socks Pair x1 @ 50,2410
+Shopping_735.png,Shopping,Gadget Gali,Bhopal,Yash Patel,B220226-735,2026-02-22,4:44PM,Earphones x1 @ 1000; Wall Clock x1 @ 580; Mobile Cover x2 @ 310; USB Cable x1 @ 290,2490
+Shopping_736.png,Shopping,Vastra Vihar Garments,Pune,Manav Kapoor,B300926-736,2026-09-30,3:52PM,Saree x1 @ 2050; Leather Belt x1 @ 300; Handkerchief Pack x2 @ 150,2650
+Utilities_737.png,Utilities,Sampark Recharge Shop,Chandigarh,Isha Iyer,B170526-737,2026-05-17,4:37PM,Landline Bill x1 @ 350,350
+Utilities_738.png,Utilities,Jan Seva Bill Kendra,Pune,Nikhil Mehta,B190626-738,2026-06-19,11:00AM,LPG Gas Cylinder x1 @ 840; Meter Rent x1 @ 20,860
+Utilities_739.png,Utilities,Sampark Recharge Shop,Chandigarh,Neha Gupta,B100826-739,2026-08-10,4:58PM,Broadband Bill x1 @ 900,900
+Utilities_740.png,Utilities,Jan Seva Bill Kendra,Pune,Pooja Nair,B251226-740,2026-12-25,10:59AM,LPG Gas Cylinder x1 @ 850; Processing Fee x1 @ 6; Late Fee x1 @ 100; Meter Rent x1 @ 25,981
+Education_741.png,Education,Medha Study Circle,New Delhi,Neha Verma,B051126-741,2026-11-05,5:34PM,School Fee x1 @ 5250; Study Material x1 @ 400,5650
+Education_742.png,Education,Vidya Sagar Book House,New Delhi,Yash Reddy,B181026-742,2026-10-18,2:10PM,Chemistry Textbook x1 @ 330; Hindi Grammar Book x1 @ 230; Maths Workbook x1 @ 190,750
+Education_743.png,Education,Medha Study Circle,New Delhi,Aarav Mehta,B230526-743,2026-05-23,3:45PM,School Fee x1 @ 5250; Exam Fee x1 @ 350; Library Fee x1 @ 340; Test Series x1 @ 760,6700
+Education_744.png,Education,Vidya Sagar Book House,New Delhi,Tara Singh,B290726-744,2026-07-29,1:45PM,Chemistry Textbook x1 @ 330,330
+Entertainment_745.png,Entertainment,Masti Zone Arcade,Noida,Yash Kapoor,B030926-745,2026-09-03,3:34PM,Video Game Hour x1 @ 100; Locker Rent x1 @ 55; Game Tokens Pack x1 @ 230; Bumper Car Ride x2 @ 90,565
+Entertainment_746.png,Entertainment,Rangmanch Theatre,Bhopal,Sneha Iyer,B210326-746,2026-03-21,1:53PM,Movie Ticket x4 @ 150; 3D Glasses x1 @ 35; Online Booking Fee x1 @ 50; Popcorn Tub x2 @ 300,1285
+Entertainment_747.png,Entertainment,Dhamaal Game Hub,Bhopal,Vihaan Verma,B230626-747,2026-06-23,1:11PM,Concert Pass x2 @ 1350; Game Tokens Pack x2 @ 120; Giant Wheel Ride x3 @ 60; Locker Rent x1 @ 60,3180
+Personal_Care_748.png,Personal Care,Komal Care Store,Pune,Ananya Reddy,B300726-748,2026-07-30,11:53AM,Trimmer x1 @ 950; Hand Wash x1 @ 80; Lip Balm x1 @ 160; Talcum Powder x1 @ 90,1280
+Personal_Care_749.png,Personal Care,Mirror Mirror Salon,Noida,Yash Patel,B241026-749,2026-10-24,5:10PM,Beard Trim x1 @ 100,100
+Personal_Care_750.png,Personal Care,Glow Ghar Cosmetics,Noida,Kabir Bose,B150226-750,2026-02-15,6:21PM,Shampoo 340ml x1 @ 200; Hand Wash x2 @ 120,440

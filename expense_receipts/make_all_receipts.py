@@ -192,7 +192,9 @@ def make_batch(all_kinds, total, out, first_serial=1, one_folder=False, varying=
         for i in range(1, count + 1):
             serial = first_serial + len(rows)
             if category in varying:
-                rates.clear()
+                shops = {shop for kind in kinds for shop in kind[0]}
+                for key in [k for k in rates if k[0] in shops]:
+                    del rates[key]
             r, day, person = make_receipt(kinds[i % len(kinds)], serial)
             assert font(42, True).getlength(r["shop"]) < 880
             assert all(font(34).getlength(n) < 420 for n, _, _ in r["items"])
